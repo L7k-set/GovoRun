@@ -10,10 +10,11 @@ Hold a hotkey, speak, release — the text appears at the cursor. No cloud, no
 account, no telemetry. Russian and English speech is recognised locally by
 **GigaAM v3 e2e RNNT (ONNX int8)**.
 
-[Download for Windows](https://github.com/L7k-set/GovoRun/releases/latest) ·
-[Русская версия](README.md) ·
-[Privacy](#privacy) ·
-[Features](#features)
+[Download installer for Windows](https://github.com/L7k-set/GovoRun/releases/latest/download/GovoRun-Setup-x64-0.1.0.exe) ·
+[Portable ZIP](https://github.com/L7k-set/GovoRun/releases/latest/download/GovoRun-portable.zip) ·
+[Русская версия](README.md)
+
+<sub>Windows 10/11 x64 · 197 MB · version 0.1.0 · installer recommended</sub>
 
 | General | Hotkeys |
 |---|---|
@@ -85,32 +86,58 @@ Sources: [Giga Pisar](https://github.com/moznoazachem/giga-pisar-win),
 
 ## Quick start
 
-### Portable
+### Installer — recommended
 
-1. Download `GovoRun-portable.zip` from the
-   [latest release](https://github.com/L7k-set/GovoRun/releases/latest).
-2. Verify SHA256 against `SHA256SUMS.txt`.
-3. Extract to a writable folder, for example `D:\GovoRun`.
-4. Run `GovoRun.exe`.
-5. Complete the first-run wizard.
+1. [Download `GovoRun-Setup-x64-0.1.0.exe`](https://github.com/L7k-set/GovoRun/releases/latest/download/GovoRun-Setup-x64-0.1.0.exe)
+   and run it.
+2. If Windows SmartScreen appears, choose **More info → Run anyway**.
+3. Complete the wizard: choose a microphone, keep **F9**, finish. Then open any
+   window, hold **F9**, speak, release.
 
-The model is included in `models/gigaam-v3-onnx-int8/`.
+The model is **bundled with the installer**; no separate model download is
+needed. The installer is per-user and does not require UAC. It creates a Start
+Menu shortcut; the desktop shortcut is optional. It does not create autostart;
+that can be enabled in the wizard or settings.
 
-### Installer
+The wizard shows a microphone level. The microphone check does not block
+completion. If the level is zero, check **Windows Settings → Privacy →
+Microphone**. The installer does not show a separate UAC or "allow microphone"
+prompt.
 
-Download `GovoRun-Setup-x64-0.1.0.exe` from the
-[release](https://github.com/L7k-set/GovoRun/releases/latest) and run it.
-It installs per user and does not require UAC.
+### Portable — for a USB drive
 
-| | Portable | Installer |
-|---|---|---|
-| Administrator rights | No | No |
-| Data location | app folder | `%APPDATA%\GovoRun` |
-| Model | included in ZIP | included in install folder |
-| Uninstall | delete the folder | Apps & Features |
+<details>
+<summary>Run without installation</summary>
 
-Windows SmartScreen may warn about the unsigned executable on first launch.
-Choose **More info → Run anyway**. This is expected for the beta.
+1. Download `GovoRun-portable.zip`.
+2. Extract to a writable folder, for example `D:\GovoRun`.
+3. Run `GovoRun.exe`.
+
+The model is inside the archive. Settings, history and logs stay in the app
+folder. See [File verification](#file-verification-advanced).
+
+</details>
+
+### If Windows warns
+
+The installer is currently unsigned, so SmartScreen may show **"Windows
+protected your PC"**:
+
+1. **More info**
+2. **Run anyway**
+
+Do not disable SmartScreen or run files from untrusted sources.
+
+## File verification (advanced)
+
+Compare SHA256 with `SHA256SUMS.txt`:
+
+```powershell
+Get-FileHash .\GovoRun-Setup-x64-0.1.0.exe -Algorithm SHA256
+Get-FileHash .\GovoRun-portable.zip -Algorithm SHA256
+```
+
+This is optional and not required to install.
 
 ## Hotkeys
 
