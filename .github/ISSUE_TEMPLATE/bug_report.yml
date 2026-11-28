@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a reproducible problem with GovoRun
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include dictation text, audio recordings, API keys, tokens or personal data.
+        For security vulnerabilities use the Security tab, not this form.
+  - type: input
+    id: version
+    attributes:
+      label: GovoRun version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2 x64"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installation type
+      options:
+        - Portable ZIP
+        - Installer
+        - Running from source
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant sanitized logs
+      description: Remove user names, full paths, audio, dictation text and tokens.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I removed personal data and secrets from the report
+          required: true
+        - label: This is not a security vulnerability
+          required: true
