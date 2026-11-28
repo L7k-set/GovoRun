@@ -15,9 +15,17 @@ account, no telemetry. Russian and English speech is recognised locally by
 [Privacy](#privacy) ·
 [Features](#features)
 
-| Hotkeys | General |
+| General | Hotkeys |
 |---|---|
-| ![Hotkeys](assets/screenshot-settings.png) | ![General settings](assets/screenshot-general.png) |
+| ![General](assets/general.png) | ![Hotkeys](assets/hotkeys.png) |
+
+| Text and replacements | Pasting |
+|---|---|
+| ![Text](assets/text.png) | ![Pasting](assets/pasting.png) |
+
+| Dictionary | First-run wizard |
+|---|---|
+| ![Dictionary](assets/dictionary.png) | ![Wizard](assets/wizard.png) |
 
 ## Features
 
