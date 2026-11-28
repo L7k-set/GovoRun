@@ -1,0 +1,41 @@
+GovoRun — pystray 0.19.5 (LGPL-3.0): source and replacement
+==========================================================
+
+GovoRun uses pystray 0.19.5, distributed under the GNU Lesser General Public
+License, version 3.0 (LGPL-3.0). pystray is used unmodified.
+
+1. Source code is included
+--------------------------
+
+The pystray Python source files are shipped as plain, unmodified .py files in
+the `_internal/pystray/` directory of this distribution. The LGPL-3.0 text is
+in `licenses/LGPL-3.0-pystray.txt`.
+
+2. How to replace pystray with your own version
+-----------------------------------------------
+
+1. Close GovoRun.
+2. Replace the contents of `_internal/pystray/` with your modified or
+   different version of pystray that is compatible with the version
+   interface used by GovoRun (the same module name and API).
+3. Start GovoRun.exe again.
+
+No rebuilding of GovoRun.exe is required.
+
+3. Written offer
+----------------
+
+If you cannot obtain the pystray source from the directory above, or want
+the official source package, it is available at:
+
+  https://github.com/moses-palmer/pystray
+  https://pypi.org/project/pystray/0.19.5/#files
+
+(the `pystray-0.19.5.tar.gz` distribution), or on request at:
+
+  GovoRun_L7k@proton.me
+
+This offer is valid for as long as this version of GovoRun is distributed,
+and for at least three years after its release.
+
+GovoRun does not claim ownership of pystray or its copyright.

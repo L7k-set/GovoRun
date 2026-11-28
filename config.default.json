@@ -1,0 +1,101 @@
+{
+  "config_version": 1,
+  "hotkeys": {
+    "push_to_talk": "f9",
+    "push_to_talk_alt": null,
+    "push_to_talk_hold_ms": 150,
+    "toggle": null,
+    "cancel": "esc",
+    "copy_last": "ctrl+alt+c",
+    "quit": "ctrl+alt+q"
+  },
+  "audio": {
+    "device": null,
+    "device_hostapi": null,
+    "prefer_communication_device": true,
+    "detect_muted_mic": true,
+    "prefer_native_16k": true,
+    "max_record_seconds": 120,
+    "vad": {
+      "enabled": true,
+      "engine": "energy",
+      "min_speech_ms": 250,
+      "silence_ms": 700,
+      "threshold_db": -45,
+      "auto_stop_on_silence": false
+    }
+  },
+  "stt": {
+    "engine": "gigaam",
+    "threads": 0,
+    "max_chunk_seconds": 24,
+    "unload_after_minutes": 10
+  },
+  "text": {
+    "clean_fillers": "soft",
+    "commands": true,
+    "dictionary_enabled": true,
+    "dictionary_path": "dictionary.default.json",
+    "auto_capitalize": true
+  },
+  "injection": {
+    "mode": "clipboard",
+    "paste_delay_ms": 300,
+    "modifier_wait_ms": 800,
+    "app_profiles": true,
+    "validate_target": true,
+    "sensitive_apps": [
+      "KeePass.exe",
+      "KeePassXC.exe",
+      "KeePassX.exe",
+      "1Password.exe",
+      "Bitwarden.exe",
+      "Dashlane.exe",
+      "LastPass.exe",
+      "RoboForm.exe",
+      "Enpass.exe",
+      "StickyPassword.exe",
+      "Keeper.exe",
+      "KeeperDesktop.exe",
+      "NordPass.exe",
+      "Proton Pass.exe",
+      "ProtonPass.exe",
+      "Kaspersky Password Manager.exe",
+      "kpm.exe",
+      "PasswordDepot.exe",
+      "SafeInCloud.exe",
+      "TrueKey.exe",
+      "RememBear.exe",
+      "mSecure.exe",
+      "Codebook.exe",
+      "PasswordBoss.exe",
+      "Zoho Vault.exe",
+      "ZohoVault.exe",
+      "LogMeOnce.exe",
+      "TeamsID.exe",
+      "Authy Desktop.exe",
+      "WinAuth.exe",
+      "Yubico Authenticator.exe",
+      "Krypton.exe"
+    ],
+    "queue_next": false
+  },
+  "profiles": {
+    "overrides": {}
+  },
+  "ui": {
+    "language": "ru",
+    "theme": "system",
+    "sounds": true,
+    "start_minimized": true,
+    "wizard_completed": false
+  },
+  "logging": {
+    "level": "INFO"
+  },
+  "history": {
+    "enabled": false,
+    "max_entries": 50,
+    "retention_days": 30
+  }
+}

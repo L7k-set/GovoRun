@@ -1,0 +1,107 @@
+GovoRun — third-party notices
+=============================
+
+GovoRun itself is licensed under the MIT License; see LICENSE.
+
+This file lists third-party components distributed with GovoRun and the
+notices that must accompany the portable distribution. Full license texts
+are in the `licenses/` directory.
+
+Model
+-----
+
+GigaAM v3, e2e RNNT, ONNX int8 export.
+Copyright (c) 2024 GigaChat Team.
+Upstream code repository: https://github.com/salute-developers/GigaAM
+(model published via the ai-sage organization on Hugging Face).
+License: MIT.
+Upstream model: https://huggingface.co/ai-sage/GigaAM-v3
+ONNX export: https://huggingface.co/istupakov/gigaam-v3-onnx
+The tokenizer was modified only to replace a build-machine path with a
+neutral placeholder; recognition behavior is unchanged. The original
+copyright notice and MIT license terms are retained.
+
+Giga Pisar
+----------
+
+giga_core.py is derived from the Giga Pisar engine and the GigaAM v3
+implementation. Copyright (c) 2026 moznoazachem.
+License: MIT.
+https://github.com/moznoazachem/giga-pisar
+
+Python and Tcl/Tk
+-----------------
+
+Python 3.12 — Python Software Foundation License.
+Tcl/Tk 8.6 — BSD-style Tcl/Tk license.
+The Tcl/Tk license text is also shipped inside the PyInstaller bundle at
+`_internal/_tk_data/license.terms`.
+
+Runtime components
+------------------
+
+  onnxruntime 1.32.0 .......... MIT License (Microsoft)
+  sentencepiece 0.2.3 ......... Apache License 2.0 (Google)
+  numpy 2.5.5 ................. BSD 3-Clause License
+  OpenBLAS .................... BSD 3-Clause License
+  Pillow 13.0.0 ............... Historical Permission Notice and Disclaimer
+                                (HPND), plus bundled image libraries
+  sounddevice 0.5.6 ........... MIT License
+  PortAudio ................... MIT License
+  keyboard 0.13.5 ............. MIT License
+  pyperclip 1.11.0 ............ BSD License
+  PyYAML 6.0.3 ................ MIT License
+  sv-ttk 2.6.1 ................ MIT License
+  six 1.17.0 .................. MIT License
+  pystray 0.19.5 .............. GNU Lesser General Public License v3.0
+                                (LGPL-3.0), unmodified
+  flatbuffers 25.12.19 ........ Apache License 2.0
+  OpenSSL 3.x ................. Apache License 2.0
+  libffi ...................... MIT License
+  zlib ........................ zlib License
+  bzip2 ....................... BSD-style license
+  expat ....................... MIT License
+
+Packaging and Windows runtime
+-----------------------------
+
+PyInstaller 6.22.3 bootloader:
+GPL-2.0-with-exception. The exception permits embedding the bootloader in a
+non-free application; the generated GovoRun executable is not placed under
+GPL by the bootloader.
+
+Microsoft Visual C++ / Universal CRT runtime DLLs are redistributed under
+the Microsoft Visual Studio redistributable terms. They are included by
+PyInstaller from the build toolchain; no Microsoft source code is modified.
+
+pystray / LGPL
+--------------
+
+pystray 0.19.5 is distributed under LGPL-3.0 and is used unmodified.
+The LGPL text is in `licenses/LGPL-3.0-pystray.txt`.
+The pystray source files are shipped as plain .py files in
+`_internal/pystray/` and can be replaced without rebuilding GovoRun.exe.
+Details and a written source offer are in `SOURCE_OFFER.txt`.
+
+Pillow bundled libraries
+------------------------
+
+The Pillow wheel includes third-party image libraries. Their notices are
+included in `licenses/HPND-Pillow.txt` and the upstream Pillow distribution.
+The build must preserve those notices in the portable ZIP.
+
+Trademarks
+----------
+
+GigaAM, Sber, SaluteDevices and other third-party names are trademarks or
+names of their respective owners. GovoRun is not affiliated with them.
+See TRADEMARKS.md.
+
+Redistribution
+--------------
+
+If you redistribute GovoRun (the portable archive, parts of it, or a
+modified build), keep this file, LICENSE, SOURCE_OFFER.txt and the
+licenses/ directory intact. Removing, truncating or rewriting the copyright
+notices and license texts of third-party components violates the terms
+under which those components are licensed.

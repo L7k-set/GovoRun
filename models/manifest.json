@@ -1,0 +1,36 @@
+{
+  "model": "gigaam-v3-e2e-rnnt",
+  "version": "0.1.0",
+  "files": [
+    {
+      "name": "v3_e2e_rnnt.yaml",
+      "url": "https://huggingface.co/istupakov/gigaam-v3-onnx/resolve/main/v3_e2e_rnnt.yaml",
+      "size": 1041,
+      "sha256": "d23270a1f327e365ebc4554b7ceee69ac12898e21092c18085151516aa58f91b"
+    },
+    {
+      "name": "v3_e2e_rnnt_encoder.onnx",
+      "url": "https://huggingface.co/istupakov/gigaam-v3-onnx/resolve/main/v3_e2e_rnnt_encoder.int8.onnx",
+      "size": 224570477,
+      "sha256": "4e0e076a6076cd110277e529b8ac8f32cd5297f7fbebad5341ae8ddb7d00817b"
+    },
+    {
+      "name": "v3_e2e_rnnt_decoder.onnx",
+      "url": "https://huggingface.co/istupakov/gigaam-v3-onnx/resolve/main/v3_e2e_rnnt_decoder.int8.onnx",
+      "size": 1159170,
+      "sha256": "89014e134865615b91e037157e46e389b1271e6072460efc010ea08e61e23146"
+    },
+    {
+      "name": "v3_e2e_rnnt_joint.onnx",
+      "url": "https://huggingface.co/istupakov/gigaam-v3-onnx/resolve/main/v3_e2e_rnnt_joint.int8.onnx",
+      "size": 687791,
+      "sha256": "ade116563dbf66e503b0994efab6b5861412743e52bf31c39fc3fffa3783d5d1"
+    },
+    {
+      "name": "v3_e2e_rnnt_tokenizer.model",
+      "url": "https://huggingface.co/ai-sage/GigaAM-v3/resolve/main/tokenizer.model",
+      "size": 255336,
+      "sha256": "828c12c991019eef952a960661f25a92d6ad279591e2ea466b4aeddf1d20a18a"
+    }
+  ]
+}

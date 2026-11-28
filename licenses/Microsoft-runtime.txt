@@ -1,0 +1,23 @@
+Microsoft Visual C++ / Universal CRT runtime
+============================================
+
+GovoRun is built with PyInstaller using the Microsoft Visual C++ toolchain.
+The portable ZIP may contain Microsoft runtime DLLs, including:
+
+  vcruntime140.dll
+  vcruntime140_1.dll
+  msvcp140.dll
+  vcomp140.dll
+  ucrtbase.dll
+  api-ms-win-crt-*.dll
+
+These files are redistributed under the Microsoft Visual Studio
+redistributable terms. They are not covered by the GovoRun MIT license.
+No Microsoft source code is modified.
+
+Upstream information:
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+
+This notice is not the full Microsoft EULA. The distributor must confirm
+the current redistribution terms for the exact Visual Studio/PyInstaller
+build before public release.
