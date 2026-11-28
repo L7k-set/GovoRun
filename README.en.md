@@ -27,6 +27,10 @@ account, no telemetry. Russian and English speech is recognised locally by
 |---|---|
 | ![Dictionary](assets/dictionary.png) | ![Wizard](assets/wizard.png) |
 
+### Demo
+
+![GovoRun demo](assets/demo.gif)
+
 ## Features
 
 | Feature | Details |
